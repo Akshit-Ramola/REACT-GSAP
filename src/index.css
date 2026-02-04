@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  background-color: #000;
+  color: white
+}
+
+span.growing {
+  background-color: #fd2c2a;
+}
+
+canvas {
+  pointer-events: none;
+}
